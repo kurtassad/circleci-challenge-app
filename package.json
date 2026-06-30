@@ -1,0 +1,14 @@
+{
+  "name": "circleci-challenge-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trivial web app with a button click test for CircleCI",
+  "scripts": {
+    "start": "npx serve . -l 3000",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "serve": "^14.2.4"
+  }
+}
